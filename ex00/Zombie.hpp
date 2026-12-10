@@ -6,7 +6,7 @@
 /*   By: ldubau <ldubau@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/09 21:59:08 by ldubau            #+#    #+#             */
-/*   Updated: 2026/12/09 23:01:29 by ldubau           ###   ########.fr       */
+/*   Updated: 2026/12/10 12:20:52 by ldubau           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,7 +14,7 @@
 #define ZOMBIE_HPP
 
 #include <iostream>
-#include <cctype>
+#include <string>
 
 class Zombie
 {
