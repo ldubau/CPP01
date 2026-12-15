@@ -6,7 +6,7 @@
 /*   By: ldubau <ldubau@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/15 19:37:21 by ldubau            #+#    #+#             */
-/*   Updated: 2026/12/15 19:47:34 by ldubau           ###   ########.fr       */
+/*   Updated: 2026/12/15 20:02:50 by ldubau           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,10 +14,13 @@
 
 int	main()
 {
-	Weapon weapon;
-	HumanA MrA("blud", weapon);
-	HumanB MrB("Foo");
+	Weapon weapon("crude spiked club");
+	HumanA MrA("Jim", weapon);
+	HumanB MrB("Tom");
 	MrB.setWeapon(weapon);
+	MrA.attack();
+	MrB.attack();
+	weapon.setType("gun");
 	MrA.attack();
 	MrB.attack();
 }
